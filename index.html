@@ -1,0 +1,398 @@
+<!DOCTYPE html>
+<html lang="sl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Padel Klub Bela Krajina</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <div class="container">
+      <div class="header-inner">
+        <button class="logo-btn" onclick="scrollToSection('domov')">
+          <img
+            class="logo-img"
+            src="data:image/webp;base64,UklGRhoRAABXRUJQVlA4IA4RAACQOwCdASqAAIAAPm0okEWkIiGYve2EQAbEsgBo+wsur7T+VCK3lnvk5P9b463xvf79HW2t8xPnOejP/R+aB1nXoAedP6tv9//7+VLMP/pXgr+N/LP3z+yftz/dvXO+T/Fr0Z5kfx77kfo/7n+4fqn/s/Bn3r/z3qBfkn8w/w/5me0z8L/tO1i0/+3f6b1BfW76J/pP8J+8P+T9Hz+E/nnqL9gvYA/Uj/ff2nzt/0d8inxv9h/gA/lv9X/7H+O91T+g/8H+c/ML21/m3+D/7/+N+Ar+Xf1r/g/4D/J91r0tVDF8P5iAkHaJdTpyRLGwgCZWXOAciX8lhLPeaYfyJZdMEgNcXi1RGpzws1P38sSQBGf/9JZVkc2z4ZA3RAbzpo2q/xOlBIdaBynoU85Q/4e48iWUPwHLiY7Hu3AKVaAXrvhitaWvbGrtRl29h7MEUEuDy6hHIM0ZNkREowUtrQiWm3TX6TwQx6BMNtmXVQKYNoxPyD20HR1cuLo6LJ8nVYjqtq2TLq2gPRb87AWVBfBED5sBWDUNTDVXOArXizUHbtxzNtSlEqEapY2BfmFquQaiM1IAn8eyHNFTj4XX6+4NrFTpas595PJCOZFHJJ2Aijl/9HL5/A73Pa+t62/DE6EguepcoAD+/WuQCss3KzNj/2hM97FzaoiIYPjSUUIiLPbEorPlk5XK6/rO+7wX+Hp+3eLT2PsW5jKSC49Ukkymv487d9bxnX4O+Mt0DhV24uDctRC23IcYRxMEOLntM2SLjmimcrtF0FAPxv/eROfyzSbWhRXTtVcbEgOWtLclW0N+OFrbQE4G8EEqJ5i1NqmvN5CiC4BmotU5qt8mbtv9M/ntLdcqaZmhwtLI5ciGwHPUGBaYhgvv2n47i1M+cXbY/wsClNBsH24unps08riPJI9ynjlT7czhG/LzdTDpwKKI9iiXy+bspe37BN3PmkmN+WGhINcTYGI2OSGPX3N+ES7EWzDisft5IWbloIY7SI4B6Oji8BnI3rHAsCSI/VeHSCH8nsXQI4c2M6Fs46mKN1NlF4pjG9bNRsWrsdFU6IKt/W4wX0yKfU+qc488YllZOMGusTuJLr5wjpqGBkXyOgQTVqED0sO1uk9E6IpMDMf3NLNTD26N8P/FWXX41IppwyEK6bM5nfw/KX9ZELvs6fe2YkqS0xLHktmFkNamIhQdqhlMBp78d7ojdZccie8Wa0oj5EO3XpRynDlw+GMkmLrj+bLdJLXM4GD0mobus/cQe6TNgepWgAwKHldqmJ0r+6Z210kBCctDXRwmxAcgpAzqy9+dCJIKUAmY02f/dcVNpu+omQX9xApQbybdXliveZoEWxPxv23rM3Eh4II9fd9CBuGkwubLcQrwpGoJyPYyDZ9mbfhtujVnh3AyhRVdeRVf7FhH6Wf8mtUf2/ljBGltKJdPRza7L3FmuPLDxh25BY3QEveLj3NroME2ABA4Av5yLJ4Fdal14NA8TZwTtBhb7sMFLw+xCFpi/gDozc+JSTfrj3LYmK38w94gP/n/kUYtJ72KmFl9iyNvwuJD0hwgNZ7gJDkvpTLKexclryBDcTJNKqpk0dYV46+fe4tU3PelqZWPwR14Y4d61St70gwFk91YH9T9868odlTPO8b2dEtsIFC9KxsgcoJCLT1gxl8bfRMpdCVkVF4cKhViY/RbEbyVFU8iQTqmUgW4g/SoVmsTEMjvIzHqwW5z3Xm7GkcSNQgeiXP1GaBVAvf1GzgkU6zo5pJ7q14mLwo3I6s+VwxzHLT4QhtUOtzi3CCJ5Lben+kQTh4+GVDaJu+luXvXdTZoxGrvxv0MmQ48vv66l4SeJiCOeM/fs8gyCWTIxk2jQE5gP/Vqs0qU3iIociTzTAL/eWt4dZ7Y3pH4YPEwZgBN1bd2w1uDukoQVDJ5tfhSFDT9/XcvJ1neGkqz4oCitY+63e399Q6sjYqriD37es48TYv5oDDnnTEj8cHvy9jR0Nc02EjDQP8sJha/BzC89UssPYuyd+60btM0Rsah4j74xe398/ljGoszvSj1U1vxCdy4ag4ak0waDcu/+ltyx9rzWvZc/OiOWZB7PAWDRQpIan7j2nL67RHqMiFh/7+SeQMntdybBzex37g91j5ikaIlDv36zx5tGc4hy6GgeqvIgY6emisL9mIYcakbv33VkVwtnOobWEUuelBAOLxnFk6Eod/MKyP6tvU3gFAJV0L0UGdzNt59d77uYSgWv+p1iyaCpCZDRyrT6zcG4ursyAenOBX7jwupqRKvfsfRp/IXo/9ze0UfJ7P2buCXySBfhGgo41I6Qo+YQMB3Y1EWunmPule61m1oghHs9CL36sxOWLPWsCzR1Q7EmaIFdHNXl8KDedeeHUPTjr+ph+FVoD//HgCaSrUXyjhSPQHIm7hrzwYsWr6/abLRJcjqJakKeb2YA8Vru6nzkwdYRvC4SGBzXrKUnbyirp0Tr9luuqx069sO+i7dyHx0wPp1yAtwIPwnpZg57FIa6/yeGIhFyEzy4RNhZLXbvOCt3q79XL5BHrBEdypfqcR+YMTWoH3o4rkwzG0iu+yMhD5+q/Emwnr0IQQSd/ynOh6yj/YlUY9dtuaqu/ufOxHMzDiEyHkXxc0Q1TD0hQm/ScI+EArRwpcReZi6rpVJRitFFYoDGgCf+qWLA7gyGCXPC2YwkNwontkE2wYvteYDhBqQx8jSkoYi8QMGoIB/NPVHx+7QINakpQe3/KCRvUbJmKFNB9Tx81H9c8DZaIYGIU0iD4IZLjV7DaoiHWH6Hpv3GG2o91RcrUcxbfzkzpW3lGjjwFHZDiMlHAyp8setPoBT4DLcDC8okZ7C4Mdbi2Ry+59Y4mbD65m4DEJ4XL9MErvk+1P5L7JZXx6BhmXRTQO2rfMoUAN4FhLuz1dwH/SSxjTTXh2Kw6pD4sqwSJkchMsmAOs9Wy+TdKLQK4gCHTVz754P8CdzuJ/5FhRJ3vWyOwXdhB/F3r5iurXG+zCZV6QhWhtBZfiAW6ib7J4p6gIn5JJDKJ31iUy6yJX4iQPwMdy2wnyEgUaFXvGYESnAYplV9VJx42SPl3H86d1B8zHljc0n3f9X2OZ423aoQfVTu+l2JPY+rAON3ESClR8M0LnM/6Hl2zc7IMASupScMmA0K02QGJfrCaukwSpSZ9fMvXysuyldqfLipK46xhR45o5LwNSSns2JFX/D25Pj+tk+qgWm4hFgzfEIoQ9pL/8uZSmtjsklDwcRgo7vY50eH/yhJQzUXEcsNTl3LhgdBf7Xgv51+aH4RN0jjuf5ji62I2ifZQPyQXdbrwd5LDdCBxVtneNshTEei/x5mOLMbNk5z5u6pqJLYX+z8w9prj7/ts7cfim02zOjDyOyof+hydRYdtph+QPnhHqY89QmPf+9h0DwHE1I2zo7DZODxPLxrWlGAsgvXDYSI8SBzbnkIk5JqDXNTGvH/S2Pms/XOrfxd9QFyJvCo64kvdFjNUXFxQvi1WGATaXI/k2iKv6aXZzr92kQSOD1VAnsvXBy2nL9KM47THK2ReCLm9xjETGYajYNMHyld0Ws8XZlv4HeiKtQwdJg54lVnIoTrld5AwKLMk5iZqgz+tnGzYJPUgMuqN4I8htpMmvGB4DmvXH5XBcqS7hn1U8fSvnnJw9BeuFTT6gmfjlia9rGXPSHYFibCXKtycNZoYC5G2qkjsx2MR+CQ2SA8Z7QFJFZFkuo8AqudmoU/cHvs8dcxNYDeZN4vCv8YlAoGbMEbZPheowsZFOgohl0dMuS/6T3aQ5M1IuO7qjYoVY+nOHeSPYTw6/fH9aPhZ/3/KaaMQkbW+Orq3cG2Df9wT9SbLNByxwCTFLH9Oz/YFiH7gdWSISYa+md9BbUd8SySWB11CzkGyC7+1F1wcIIIyBYe3USsbDpw+ZZofkmab6Uvr5i3Ec9bzoFqyb+BVST1VhCJ9b/v+WjjRLrux+GvxD7TANOPqozQ60mA223BMLwm18LB97EkZZSEvKLZdZb9raWxlcIdiM7L7q1ORm/QZC6c22hE74276ABQIsGgSaUS+99so6TzXvLJkD48QPeorHRlsKDrkKq7RxwjUAlvGIDMPRK7w/QLtlQhmzHUMGpscnuVpcNQ9CZQFsFd0y4aO7dNYziVbon8LMfjZT+Z2EIXyYV0DzAyYLk4dRnqpuLct5gv0u+1lw7heXLZfe/jNchMWb/LemdxfYXevniWs+8axXh3gBe8Qw9rA2IdaGh8I3pD3sH26052iT05H94pzWh51k1fTsJExSEtk15Y/de998ouS1CWPK7VUcKDEOy83FnfTCQc6PhCYFOjxrjX54eaeODlnBw3eIYAwHjMav+4O/GwbBbtgCDT1eOTKmkOMlAwG8OZH1vNe8+QZssMtzZaZZSq6AVSeRYQmuUfGhyhL9HpnXE7VCMA3KbyIkJBaOvH1V2c4Jz476XdS9qGEjQbhucD/i+5W7wAsTnSvIq70c3vRU5sZvrDZtGJXxtrc04JyNUTPim88GXRzNgCk2ktuzdVwjzBwYFHQp7IZXOXA8yHWvA71LgN1HdfksQ3FLVW/pfc/BSG6UB6DQ5TLYMAHN3JQt3vCUz3ACP6yzL57CgU7WgHmUUWGuhABbuTRbthuEOrS/KF88InznJ7/6JIW5Hh2ij19eGL81zFufDGvapS6/l8sjbfsJD3C8z85p2Ox1zcIr1JaJPan5k3AueUHy9m2Wun5MANB8KSdy6olWEIfrGjRYuD54n+cDTvNHaI0nc2LqnoOzRRC1PYsHLRtGjY6sFDo03n9UgTOlUQTk8RKPeWV0oVn8ZkyzEAvAAu2t3y8kAW8uxB7W6Fv8XaEhPPyC2pXOK3vRRAr9HeN6vCvO+yXeBrIRx7hCj4OGC36g3r0o1b+/Rbf4emWyBMq96G9hp9XKnvCuta2fWQRWODMhxua+V71i8vmuwvLaW7Jmt0A2uoPDWqt7W+EjUPgpYfFNL50x144ahF/JDPZfugl5f03+gKPUyTdMRXE5WdPtFtX1yykSJ2fgX5LboJK674t5dgTlZ86JDXubMCu9XejC+B9tMGrTGbswr0+H6BSzo8GHakLOthRQz1DC6DVPhTXxXokDEL9Qpw0Ql1l6KesaUQaOZdmly5XRedej7UvJWu7VyLYe3VUQOyb6Z2QtBj/IpnZjZC5OlxHAX0DuBoXkZdGdOJyyC1ySf6FA+S16Lt8nFdOUfZskYGPpWITbatnQsbw5N/qyJ341tmstNMB9/k5Ff1sfe6J+9Z+KlG8ttR2vn/IzLyeObmeq8OvGqzGgk9WXRveScMtMtZC4Y4mN+OndXYMnO6EU5YRSDmZz+cf2oEMYYsKs1TOoISQ2hlaYmhe5VgJk5XEdfcNvjYt6yXd30q9bTgzWdeBkrwUSXpOqXKxkiwV/gNUhPDSucC6ksPa+Vc6w73sWBBIxWPz+orG9OcPG7/8DjaD69eM988G+Lc1/NDbo6+lSYsGSwUDP5+6WBjIg5FGORpdpptEKdUsQ3YrVh9522AtnSelR7rO5HFeyxkbiASo8/J4Hi1s10/yCVTTeddqnydz7UcfrukBkExtuYMQHpkivs3IbkKShuh1qfuUOgZOeMA3MbFfJL05Ejwc8S4fVxke8Pd1gQ1rcGh0jGxq5+YVHwGIS8tsowTyCEnqYjZdEFOQxOFOMdk5m3Swi2TmPLf63zMmsCobwMZH985X7Mq6lQaya1kUmUeYmr3JjC591FchkKyAMpMJNvWWp4VYCriNlWnMTrkc+kyBlxVka63yVY+N52l8B9AL9bAsRNdMIMZwAAAAAA"
+            alt="Padel Klub Bela Krajina logo"
+          />
+          <span>Padel Klub Bela Krajina</span>
+        </button>
+
+        <nav class="desktop-nav">
+          <button onclick="scrollToSection('domov')">Domov</button>
+          <button onclick="scrollToSection('cenik')">Cenik</button>
+          <button onclick="scrollToSection('termini')">Termini</button>
+          <button onclick="scrollToSection('onas')">O nas</button>
+          <button onclick="scrollToSection('lokacija')">Lokacija</button>
+          <button onclick="scrollToSection('kontakt')">Kontakt</button>
+        </nav>
+
+        <button class="menu-toggle" onclick="toggleMobileMenu()">☰</button>
+      </div>
+
+      <div class="mobile-menu" id="mobileMenu">
+        <nav class="mobile-nav">
+          <button onclick="scrollToSection('domov')">Domov</button>
+          <button onclick="scrollToSection('cenik')">Cenik</button>
+          <button onclick="scrollToSection('termini')">Termini</button>
+          <button onclick="scrollToSection('onas')">O nas</button>
+          <button onclick="scrollToSection('lokacija')">Lokacija</button>
+          <button onclick="scrollToSection('kontakt')">Kontakt</button>
+        </nav>
+      </div>
+    </div>
+  </header>
+
+  <section class="hero" id="domov">
+    <div class="hero-overlay"></div>
+    <div class="hero-content">
+      <div class="hero-ball"></div>
+
+      <img
+        class="hero-logo"
+        src="data:image/webp;base64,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"
+        alt="Padel Klub Bela Krajina logo"
+      />
+
+      <h1>Padel Klub Bela Krajina</h1>
+      <p>
+        Prvi sodoben padel klub v regiji. Šport, druženje in zabava na enem mestu.
+      </p>
+
+      <div class="hero-buttons">
+        <button class="btn btn-green" onclick="openModal('reservationModal')">
+          Rezerviraj termin
+        </button>
+        <button class="btn btn-white" onclick="openModal('registerModal')">
+          Registracija igralca
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <section class="features container">
+    <div class="grid-3">
+      <div class="card feature-card">
+        <div class="icon">📍</div>
+        <h3>Moderna igrišča</h3>
+        <p>Notranja in zunanja profesionalna padel igrišča.</p>
+      </div>
+
+      <div class="card feature-card">
+        <div class="icon">👥</div>
+        <h3>Tečaji & Liga</h3>
+        <p>Organizirani tečaji, turnirji in rekreativna liga.</p>
+      </div>
+
+      <div class="card feature-card">
+        <div class="icon">📅</div>
+        <h3>Enostavna rezervacija</h3>
+        <p>Hitra spletna rezervacija terminov preko aplikacije.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="pricing" id="cenik">
+    <div class="container">
+      <h2 class="section-title">Cenik</h2>
+
+      <div class="grid-3">
+        <div class="card pricing-card">
+          <h3>Najem igrišča</h3>
+          <p class="price">15 € / ura</p>
+          <button class="btn btn-green" onclick="openModal('reservationModal')">Rezerviraj</button>
+        </div>
+
+        <div class="card pricing-card pricing-highlight">
+          <h3>Mesečna članarina</h3>
+          <p class="price">50 €</p>
+          <button class="btn btn-green" onclick="openModal('registerModal')">Postani član</button>
+        </div>
+
+        <div class="card pricing-card">
+          <h3>Treningi</h3>
+          <p class="price">100 € / mesec</p>
+          <button class="btn btn-green" onclick="openModal('registerModal')">Prijava</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="slots" id="termini">
+    <div class="container">
+      <div class="slots-intro">
+        <h2 class="section-title">Prosti termini</h2>
+        <p>
+          Spodaj je primer prostih terminov za rezervacijo igrišča. Za hiter termin klikni na rezervacijo.
+        </p>
+      </div>
+
+      <div class="grid-3">
+        <div class="slot-card">
+          <div class="slot-top">
+            <div>
+              <h3>Ponedeljek</h3>
+              <div class="slot-time">🕒 16:00–17:00</div>
+            </div>
+            <span class="badge badge-green">Prosto</span>
+          </div>
+          <button class="btn btn-green slot-btn" onclick="openModal('reservationModal')">
+            Rezerviraj termin
+          </button>
+        </div>
+
+        <div class="slot-card">
+          <div class="slot-top">
+            <div>
+              <h3>Torek</h3>
+              <div class="slot-time">🕒 18:00–19:00</div>
+            </div>
+            <span class="badge badge-green">Prosto</span>
+          </div>
+          <button class="btn btn-green slot-btn" onclick="openModal('reservationModal')">
+            Rezerviraj termin
+          </button>
+        </div>
+
+        <div class="slot-card">
+          <div class="slot-top">
+            <div>
+              <h3>Sreda</h3>
+              <div class="slot-time">🕒 19:00–20:00</div>
+            </div>
+            <span class="badge badge-yellow">Zadnja mesta</span>
+          </div>
+          <button class="btn btn-green slot-btn" onclick="openModal('reservationModal')">
+            Rezerviraj termin
+          </button>
+        </div>
+
+        <div class="slot-card">
+          <div class="slot-top">
+            <div>
+              <h3>Četrtek</h3>
+              <div class="slot-time">🕒 17:00–18:00</div>
+            </div>
+            <span class="badge badge-green">Prosto</span>
+          </div>
+          <button class="btn btn-green slot-btn" onclick="openModal('reservationModal')">
+            Rezerviraj termin
+          </button>
+        </div>
+
+        <div class="slot-card">
+          <div class="slot-top">
+            <div>
+              <h3>Petek</h3>
+              <div class="slot-time">🕒 20:00–21:00</div>
+            </div>
+            <span class="badge badge-green">Prosto</span>
+          </div>
+          <button class="btn btn-green slot-btn" onclick="openModal('reservationModal')">
+            Rezerviraj termin
+          </button>
+        </div>
+
+        <div class="slot-card">
+          <div class="slot-top">
+            <div>
+              <h3>Sobota</h3>
+              <div class="slot-time">🕒 10:00–11:00</div>
+            </div>
+            <span class="badge badge-red">Zasedeno</span>
+          </div>
+          <button class="btn btn-green slot-btn" disabled>
+            Termin zaseden
+          </button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="gallery container" id="galerija">
+    <h2 class="section-title">Naš klub</h2>
+
+    <div class="grid-3">
+      <img
+        src="https://padelslovenija.si/wp-content/uploads/2024/10/igrisce-za-padel.jpg"
+        alt="Padel igrišče"
+      />
+      <img
+        src="https://www.bivillage.com/wp-content/uploads/2024/04/padel-banner.jpg"
+        alt="Igra padla"
+      />
+      <img
+        src="https://www.lta.org.uk/49614e/globalassets/padel-play/adults/padel-players-on-court-rules.jpg"
+        alt="Padel igralci"
+      />
+    </div>
+  </section>
+
+  <section class="text-section" id="onas">
+    <h2 class="section-title">O nas</h2>
+    <p>
+      Padel Klub Bela Krajina je prvi padel klub v Beli krajini, namenjen vsem
+      ljubiteljem športa, rekreacije in druženja. Naš cilj je približati hitro
+      rastoč šport padel širši skupnosti ter ustvariti prostor, kjer se lahko
+      srečujejo začetniki, rekreativci in izkušeni igralci.
+    </p>
+    <p>
+      V klubu ponujamo sodobna padel igrišča, organizirane treninge,
+      rekreativne lige in turnirje. Ne glede na to ali prvič držiš lopar v
+      roki ali pa že redno igraš padel, pri nas najdeš odlično okolje za
+      šport, zabavo in nova poznanstva.
+    </p>
+    <p>
+      Pridruži se nam in postani del prve padel skupnosti v Beli krajini.
+    </p>
+  </section>
+
+  <section class="text-section" id="vizija">
+    <h2 class="section-title">Naša vizija</h2>
+    <p>
+      Naša vizija je razviti padel kot enega najbolj priljubljenih športov v
+      Beli krajini. Želimo ustvariti sodoben športni center, kjer se bodo
+      lahko družili prijatelji, družine in športni navdušenci vseh starosti.
+    </p>
+    <p>
+      Naš cilj je organizirati redne turnirje, ligo za rekreativne in
+      tekmovalne igralce ter povezati lokalno skupnost skozi šport in
+      aktivno preživljanje prostega časa.
+    </p>
+    <p>
+      Verjamemo, da lahko padel postane pomemben del športnega življenja v
+      naši regiji ter ponudi novo priložnost za gibanje, zabavo in druženje.
+    </p>
+  </section>
+
+  <section class="contact" id="kontakt">
+    <h2 class="section-title">Kontakt</h2>
+    <p>📍 Griblje 52a, 8332 Gradac</p>
+    <p>📞 +386 31 845 210</p>
+    <p>✉ info@padelbela-krajina.si</p>
+    <p><small>Lokacija kluba: Griblje 52a, 8332 Gradac, Slovenija</small></p>
+
+    <div class="contact-actions">
+      <button class="btn btn-green" onclick="openModal('contactModal')">
+        Kontaktiraj nas
+      </button>
+    </div>
+
+    <a
+      id="lokacija"
+      class="location-card"
+      href="https://www.google.com/maps/search/?api=1&query=Griblje+52a+8332+Gradac+Slovenia"
+      target="_blank"
+      rel="noreferrer"
+    >
+      <div class="location-grid">
+        <div>
+          <h3>Lokacija kluba</h3>
+          <p>Padel Klub Bela Krajina</p>
+          <p>Griblje 52a, 8332 Gradac, Slovenija</p>
+          <p>
+            Klikni na to okno in odpri lokacijo kluba v Google Maps za navigacijo.
+          </p>
+        </div>
+
+        <div class="location-right">
+          <div class="location-button">📍 Odpri lokacijo</div>
+        </div>
+      </div>
+    </a>
+  </section>
+
+  <div class="modal-overlay" id="reservationModal">
+    <div class="modal">
+      <h2>Rezervacija termina</h2>
+      <form class="form" onsubmit="submitAndClose(event, 'reservationModal')">
+        <input type="text" placeholder="Ime in priimek" required />
+        <input type="email" placeholder="Email" required />
+        <div>
+          <label>Izberi datum</label>
+          <input type="date" required />
+        </div>
+        <div>
+          <label>Izberi uro</label>
+          <select required>
+            <option value="">Izberi termin</option>
+            <option>08:00</option>
+            <option>09:00</option>
+            <option>10:00</option>
+            <option>11:00</option>
+            <option>12:00</option>
+            <option>13:00</option>
+            <option>14:00</option>
+            <option>15:00</option>
+            <option>16:00</option>
+            <option>17:00</option>
+            <option>18:00</option>
+            <option>19:00</option>
+            <option>20:00</option>
+            <option>21:00</option>
+          </select>
+        </div>
+        <div class="form-actions">
+          <button type="submit" class="btn btn-green">Pošlji rezervacijo</button>
+          <button type="button" class="btn btn-gray" onclick="closeModal('reservationModal')">Zapri</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <div class="modal-overlay" id="registerModal">
+    <div class="modal">
+      <h2>Registracija igralca</h2>
+      <form class="form" onsubmit="submitAndClose(event, 'registerModal')">
+        <input type="text" placeholder="Ime" />
+        <input type="text" placeholder="Priimek" />
+        <input type="email" placeholder="Email" />
+        <input type="password" placeholder="Geslo" required />
+        <input type="password" placeholder="Potrdi geslo" required />
+        <input type="tel" placeholder="Telefon" />
+        <div class="form-actions">
+          <button type="submit" class="btn btn-green">Registriraj se</button>
+          <button type="button" class="btn btn-gray" onclick="closeModal('registerModal')">Zapri</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <div class="modal-overlay" id="contactModal">
+    <div class="modal">
+      <h2>Pošlji sporočilo</h2>
+      <form class="form" onsubmit="submitAndClose(event, 'contactModal')">
+        <input type="text" placeholder="Ime" required />
+        <input type="email" placeholder="Email" required />
+        <textarea rows="4" placeholder="Tvoje sporočilo" required></textarea>
+        <div class="form-actions">
+          <button type="submit" class="btn btn-green">Pošlji</button>
+          <button type="button" class="btn btn-gray" onclick="closeModal('contactModal')">Zapri</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <div class="newsletter" id="newsletter">
+    <h3>🎁 -20% popust na prvi termin</h3>
+    <p>
+      Prijavi se na e-novice in prejmi 20% popust na svojo prvo rezervacijo
+      igrišča ter novice o turnirjih in dogodkih.
+    </p>
+    <form onsubmit="submitNewsletter(event)">
+      <input type="email" placeholder="Tvoj email" required />
+      <div class="form-actions">
+        <button type="submit" class="btn btn-green">Prijava</button>
+        <button type="button" class="btn btn-gray" onclick="closeNewsletter()">Zapri</button>
+      </div>
+    </form>
+  </div>
+
+  <footer>
+    © <span id="year"></span> Padel Klub Bela Krajina. Vse pravice pridržane.
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
